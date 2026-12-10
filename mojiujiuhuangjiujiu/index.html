@@ -1,0 +1,880 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>摸久久黄久久_久久陪伴社区_温馨生活服务平台</title>
+<meta name="description" content="摸久久黄久久是专注家庭陪伴与生活服务的温馨平台，提供久伴计划、生活资讯、社区活动与成员故事，让每一次相处都温暖长久。">
+<meta name="keywords" content="摸久久黄久久,久久陪伴,家庭生活服务,温馨社区,生活资讯">
+<meta name="theme-color" content="#2f6f6b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "摸久久黄久久",
+  "url": "https://www.example.com/",
+  "description": "摸久久黄久久专注家庭陪伴与生活服务的温馨平台。",
+  "slogan": "让每一次相处都温暖长久",
+  "foundingDate": "2018-05-20",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "杭州"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-dark:#1f4f4c;
+  --brand-light:#7fb7ae;
+  --accent:#e8a33d;
+  --accent-soft:#f7e6c6;
+  --ink:#20302f;
+  --ink-soft:#4c605e;
+  --bg:#f4f8f7;
+  --bg-alt:#e7f0ee;
+  --card:#ffffff;
+  --line:#cfe0dd;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,79,76,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.35;font-weight:700;color:var(--ink)}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem)}
+h2{font-size:clamp(1.4rem,3vw,2rem)}
+h3{font-size:1.15rem}
+p{color:var(--ink-soft)}
+ul{list-style:none}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.section{padding:clamp(48px,7vw,88px) 0}
+.section-alt{background:var(--bg-alt)}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.14em;
+  color:var(--brand);background:#dcece9;padding:5px 14px;border-radius:999px;
+  margin-bottom:14px;font-weight:600;
+}
+.sec-head{max-width:760px;margin-bottom:36px}
+.sec-head p{margin-top:12px;font-size:1.02rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;padding:12px 20px;max-width:var(--maxw);margin:0 auto;
+}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.18rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand-light),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:9px 12px;cursor:pointer;color:var(--brand-dark);
+  font-size:.95rem;font-weight:600;
+}
+.main-nav{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.main-nav a{
+  padding:8px 13px;border-radius:999px;font-size:.94rem;font-weight:600;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#dcece9;color:var(--brand-dark)}
+.main-nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.header-cta{
+  background:var(--brand);color:#fff!important;padding:9px 18px;border-radius:999px;
+  font-weight:700;font-size:.92rem;white-space:nowrap;transition:background .2s,transform .2s;
+}
+.header-cta:hover{background:var(--brand-dark);transform:translateY(-1px)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#e7f0ee 0%,#f4f8f7 55%,#fbf3e3 100%);
+  padding:clamp(56px,9vw,110px) 0 clamp(48px,7vw,90px);
+}
+.hero::after{
+  content:"";position:absolute;right:-140px;top:-120px;width:420px;height:420px;
+  border-radius:50%;background:radial-gradient(circle,#bfe0d9,transparent 68%);opacity:.7;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1 span{color:var(--brand)}
+.hero-lead{margin-top:18px;font-size:1.06rem;max-width:560px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 26px;border-radius:999px;font-weight:700;font-size:.98rem;
+  cursor:pointer;border:2px solid transparent;transition:transform .2s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,107,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);color:#fff}
+.btn-ghost{background:transparent;border-color:var(--brand);color:var(--brand-dark)}
+.btn-ghost:hover{background:var(--brand);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:32px;margin-top:38px;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.6rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.86rem;color:var(--ink-soft)}
+.hero-media{position:relative}
+.hero-media img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3.2;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-10px;bottom:-16px;background:var(--card);border-radius:14px;
+  padding:12px 18px;box-shadow:var(--shadow);font-size:.86rem;color:var(--brand-dark);
+  font-weight:700;border-left:4px solid var(--accent);
+}
+
+/* cards / grid */
+.grid{display:grid;gap:24px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  padding:26px;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card h3{margin-bottom:10px;color:var(--brand-dark)}
+.card p{font-size:.95rem}
+.card-icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:#dcece9;color:var(--brand-dark);font-weight:800;margin-bottom:16px;font-size:1.1rem;
+}
+.card .tag{
+  display:inline-block;margin-top:14px;font-size:.78rem;font-weight:700;
+  color:var(--brand-dark);background:var(--accent-soft);padding:4px 12px;border-radius:999px;
+}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.split h2{margin-bottom:16px}
+.split p{margin-bottom:14px}
+.checklist{margin-top:8px}
+.checklist li{
+  position:relative;padding-left:30px;margin-bottom:10px;color:var(--ink-soft);font-size:.96rem;
+}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:21px;height:21px;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:.72rem;display:grid;place-items:center;font-weight:800;
+}
+
+/* filter + list */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;
+  margin-bottom:28px;
+}
+.chips{display:flex;gap:9px;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:8px 16px;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;flex:1;min-width:220px;max-width:340px}
+.search-box input{
+  width:100%;padding:11px 16px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-size:.92rem;color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,111,107,.16)}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.news-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.news-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.news-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.news-body{padding:20px;display:flex;flex-direction:column;flex:1}
+.news-body .meta{font-size:.78rem;color:var(--brand);font-weight:700;margin-bottom:8px;letter-spacing:.04em}
+.news-body h3{font-size:1.02rem;margin-bottom:8px}
+.news-body p{font-size:.9rem;flex:1}
+.news-foot{display:flex;align-items:center;justify-content:space-between;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line)}
+.like-btn{
+  background:none;border:none;cursor:pointer;font-size:.86rem;font-weight:700;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:6px;transition:color .2s;font-family:inherit;
+}
+.like-btn:hover{color:var(--brand)}
+.like-btn.liked{color:var(--accent)}
+.like-btn.liked .heart{transform:scale(1.15)}
+.heart{transition:transform .2s;display:inline-block}
+.more-link{font-size:.85rem;font-weight:700}
+.empty-tip{display:none;padding:40px 0;text-align:center;color:var(--ink-soft)}
+
+/* stories */
+.story-list{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.story{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;
+  position:relative;transition:border-color .2s,box-shadow .2s;
+}
+.story:hover{box-shadow:var(--shadow);border-color:var(--brand-light)}
+.story::before{
+  content:"“";position:absolute;top:8px;right:22px;font-size:3.4rem;color:#dcece9;font-family:Georgia,serif;line-height:1;
+}
+.story p{font-size:.96rem;margin-bottom:16px;position:relative;z-index:1}
+.story-author{display:flex;align-items:center;gap:12px}
+.avatar{width:42px;height:42px;border-radius:50%;object-fit:cover;flex:none}
+.story-author b{display:block;font-size:.92rem;color:var(--ink)}
+.story-author span{font-size:.8rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{max-width:820px;margin:0 auto}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:18px 22px;font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;
+  align-items:center;gap:16px;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .mark{color:var(--brand);font-size:1.3rem;transition:transform .3s;flex:none}
+.faq-item.open .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 22px 20px;font-size:.94rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,#3d8a80);
+  color:#fff;border-radius:24px;padding:clamp(32px,5vw,56px);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:30px;align-items:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#dcece9;margin-top:12px;max-width:520px}
+.cta-band .btn-primary{background:var(--accent);color:#3a2a10;box-shadow:none}
+.cta-band .btn-primary:hover{background:#f2b856;color:#3a2a10}
+.cta-side{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+
+/* footer */
+.site-footer{background:#1f3f3c;color:#bfd6d2;padding:56px 0 24px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+.site-footer p,.site-footer a{color:#bfd6d2;font-size:.9rem}
+.site-footer a:hover{color:var(--accent)}
+.site-footer li{margin-bottom:9px}
+.footer-brand .logo{color:#fff;margin-bottom:14px}
+.footer-bottom{
+  margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16);
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#9dbab5;
+}
+
+/* toast / modal / top */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,24px);
+  background:var(--brand-dark);color:#fff;padding:12px 24px;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+  box-shadow:0 10px 28px rgba(0,0,0,.24);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.15rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s,background .2s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,42,40,.55);display:none;place-items:center;
+  z-index:300;padding:20px;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--card);border-radius:18px;max-width:460px;width:100%;padding:30px;
+  box-shadow:0 30px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-bottom:12px;color:var(--brand-dark)}
+.modal p{font-size:.94rem;margin-bottom:18px}
+.modal label{display:block;font-size:.86rem;font-weight:700;margin-bottom:6px;color:var(--ink)}
+.modal input,.modal textarea{
+  width:100%;font-family:inherit;font-size:.92rem;padding:10px 14px;border-radius:10px;
+  border:1px solid var(--line);margin-bottom:14px;outline:none;background:var(--bg);
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,111,107,.14)}
+.modal-actions{display:flex;gap:12px;justify-content:flex-end}
+.modal-actions .btn{padding:9px 20px;font-size:.9rem}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{gap:32px}
+  .grid-3,.news-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    flex-direction:column;align-items:stretch;gap:2px;padding:12px 16px 18px;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:11px 14px;border-radius:10px}
+  .header-cta{text-align:center;margin-top:8px}
+  .header-inner{position:relative}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .hero-stats{gap:22px}
+  .grid-3,.news-grid,.grid-2,.story-list,.split{grid-template-columns:1fr}
+  .split{gap:26px}
+  .split img{order:-1}
+  .footer-grid{grid-template-columns:1fr;gap:26px}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+}
+@media (max-width:480px){
+  .hero-stats b{font-size:1.3rem}
+  .btn{width:100%}
+  .hero-actions{flex-direction:column}
+  .modal{padding:22px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#top" class="logo" aria-label="摸久久黄久久 首页">
+      <span class="logo-mark">久久</span>
+      摸久久黄久久
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#about">平台理念</a>
+      <a href="#services">久伴服务</a>
+      <a href="#news">生活资讯</a>
+      <a href="#stories">成员故事</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join" class="header-cta">加入计划</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">久久陪伴 · 温暖同行</span>
+        <h1>摸久久黄久久，<br>让每一次相处都<span>温暖长久</span></h1>
+        <p class="hero-lead">摸久久黄久久是一个聚焦家庭陪伴与社区生活的服务平台。我们相信，熟稔的问候、准时的照料、可被记住的小习惯，才是日子真正柔软的底色。自2018年以来，我们已陪伴超过三万个家庭走过日常。</p>
+        <div class="hero-actions">
+          <a href="#services" class="btn btn-primary">了解久伴服务</a>
+          <a href="#stories" class="btn btn-ghost">读成员故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>32,000+</b><span>长期陪伴家庭</span></div>
+          <div><b>1,280</b><span>认证生活陪伴师</span></div>
+          <div><b>8 年</b><span>持续服务经验</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1516302752625-fcc3c50ae61f?auto=format&fit=crop&w=1000&q=80" alt="摸久久黄久久生活陪伴师与家庭成员在午后客厅交流的近景" loading="eager" width="1000" height="800">
+        <div class="hero-badge">本周新增陪伴预约 486 次</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">平台理念</span>
+        <h2>摸久久黄久久，坚持把陪伴做慢、做细、做久</h2>
+        <p>我们不追求把服务做成流水线。摸久久黄久久的每一位生活陪伴师都要经过至少 40 小时的情景培训，熟悉家庭节奏、沟通边界与安全常识，再进入真实的相处。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-icon">久</div>
+          <h3>长期主义</h3>
+          <p>摸久久黄久久优先匹配能长期服务的陪伴师。稳定的面孔，比频繁更换更让人安心，也让老人和孩子不必反复适应新的说话方式。</p>
+          <span class="tag">稳定优先</span>
+        </article>
+        <article class="card">
+          <div class="card-icon">摸</div>
+          <h3>细节可感</h3>
+          <p>记住一杯茶的温度、一次午睡的时长、一句不爱听的话。摸久久黄久久把这些写进家庭档案，让服务从“完成”变成“懂你”。</p>
+          <span class="tag">贴心档案</span>
+        </article>
+        <article class="card">
+          <div class="card-icon">黄</div>
+          <h3>暖色节奏</h3>
+          <p>黄久久的暖黄色，是我们对生活的想象：不喧哗、不刺眼，像傍晚窗户透出的灯。所有流程设计都围绕这个节奏展开。</p>
+          <span class="tag">温度标准</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section section-alt" id="services">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">久伴服务</span>
+          <h2>从一顿饭到一次远行，摸久久黄久久都在</h2>
+          <p>久伴服务分为日常照料、情感陪伴与节奏支持三条线。用户可按周、按次或按场景预约，所有服务内容在开始前都会与家庭一起确认，避免临时增减带来的不安。</p>
+          <ul class="checklist">
+            <li>日常照料：餐食准备、居家整理、用药提醒与陪同就医</li>
+            <li>情感陪伴：聊天散步、兴趣共学、节日陪伴与生日小仪式</li>
+            <li>节奏支持：作息调整、出行陪同、家庭活动策划与记录</li>
+            <li>安全机制：服务打卡、双向评价、突发情况三级响应</li>
+          </ul>
+          <div class="hero-actions">
+            <a href="#join" class="btn btn-primary">预约一次体验</a>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=80" alt="摸久久黄久久陪伴师在明亮客厅陪伴长者阅读与聊天" loading="lazy" width="1000" height="750">
+      </div>
+
+      <div class="grid grid-3" style="margin-top:48px">
+        <article class="card">
+          <div class="card-icon">01</div>
+          <h3>日常照料计划</h3>
+          <p>面向独居长者的固定上门服务，覆盖餐食、清洁、用药提醒。摸久久黄久久会在首周建立饮食与作息档案，之后按档案执行，减少反复沟通。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">02</div>
+          <h3>周末久伴计划</h3>
+          <p>为双职工家庭提供周末陪伴，陪孩子阅读、做手工、到公园散步。摸久久黄久久要求陪伴师提前了解孩子的兴趣，而非临时找活动。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">03</div>
+          <h3>节日温暖计划</h3>
+          <p>春节、中秋、重阳等节日的特别陪伴，包含节日餐食、小礼物与合影记录。摸久久黄久久希望节日不因忙碌而被略过，而是被认真记住。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">生活资讯</span>
+        <h2>摸久久黄久久生活观察</h2>
+        <p>来自服务一线的观察与整理，记录真实的陪伴细节。用标签筛选，或直接搜索你关心的话题。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="家庭">家庭</button>
+          <button class="chip" data-filter="长者">长者</button>
+          <button class="chip" data-filter="节日">节日</button>
+          <button class="chip" data-filter="沟通">沟通</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索资讯关键词，如 长者、节日" aria-label="搜索生活资讯">
+        </div>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="news-card" data-cat="长者" data-title="长者作息调整的三件小事">
+          <img src="https://images.unsplash.com/photo-1447005497901-b3e9ee359928?auto=format&fit=crop&w=800&q=80" alt="长者午后在窗边喝茶的生活场景，摸久久黄久久生活观察配图" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <div class="meta">长者 · 2026-11-26</div>
+            <h3>长者作息调整的三件小事</h3>
+            <p>午睡时长、晚饭时间与傍晚散步，是三件最容易被忽略却影响睡眠的小事。摸久久黄久久建议从固定一件开始，连续两周记录变化。</p>
+            <div class="news-foot">
+              <button class="like-btn" data-likes="126"><span class="heart">♡</span> <span class="num">126</span></button>
+              <a class="more-link" href="#join">预约咨询</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="家庭" data-title="双职工家庭的周末陪伴清单">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80" alt="双职工家庭成员在周末一起整理书桌，摸久久黄久久家庭陪伴配图" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <div class="meta">家庭 · 2026-11-18</div>
+            <h3>双职工家庭的周末陪伴清单</h3>
+            <p>真正的陪伴不是把时间填满。摸久久黄久久整理了六个“低压力”活动：一起择菜、整理旧照片、给植物换盆，让相处自然发生。</p>
+            <div class="news-foot">
+              <button class="like-btn" data-likes="98"><span class="heart">♡</span> <span class="num">98</span></button>
+              <a class="more-link" href="#join">预约咨询</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="沟通" data-title="和长辈说话，先停三秒">
+          <img src="https://images.unsplash.com/photo-1573497491208-6b1acb260507?auto=format&fit=crop&w=800&q=80" alt="陪伴师与长辈在沙发前耐心交谈，摸久久黄久久沟通技巧配图" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <div class="meta">沟通 · 2026-11-10</div>
+            <h3>和长辈说话，先停三秒</h3>
+            <p>重复的提问往往不是遗忘，而是想确认被听见。摸久久黄久久在培训中反复强调：回应之前，先停三秒，看着对方把话说完。</p>
+            <div class="news-foot">
+              <button class="like-btn" data-likes="214"><span class="heart">♡</span> <span class="num">214</span></button>
+              <a class="more-link" href="#join">预约咨询</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="节日" data-title="重阳节的四个小安排">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80" alt="重阳节家庭餐桌与暖色灯光的节日陪伴场景，摸久久黄久久节日计划配图" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <div class="meta">节日 · 2026-10-28</div>
+            <h3>重阳节的四个小安排</h3>
+            <p>登高不必远行，一杯热茶、一次楼下的散步、一张合影、一句认真说的祝福，就能让节日有分量。摸久久黄久久为每个节日准备行动小卡。</p>
+            <div class="news-foot">
+              <button class="like-btn" data-likes="167"><span class="heart">♡</span> <span class="num">167</span></button>
+              <a class="more-link" href="#join">预约咨询</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="长者" data-title="居家安全的五处盲点">
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=80" alt="居家厨房与走道的安全细节检查，摸久久黄久久长者居家安全配图" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <div class="meta">长者 · 2026-10-19</div>
+            <h3>居家安全的五处盲点</h3>
+            <p>夜灯、浴室防滑垫、常用物品高度、插座位置与地面电线。摸久久黄久久的入户检查表把这五项放在第一页，并建议每半年复核。</p>
+            <div class="news-foot">
+              <button class="like-btn" data-likes="183"><span class="heart">♡</span> <span class="num">183</span></button>
+              <a class="more-link" href="#join">预约咨询</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="家庭" data-title="一次家庭会议的模板">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=80" alt="家庭成员围桌讨论家庭安排，摸久久黄久久家庭沟通配图" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <div class="meta">家庭 · 2026-10-08</div>
+            <h3>一次家庭会议的模板</h3>
+            <p>家庭成员之间也需要流程。摸久久黄久久提供了一份二十分钟会议模板：先讲感受，再讲安排，最后只定一件事，避免讨论变成争执。</p>
+            <div class="news-foot">
+              <button class="like-btn" data-likes="142"><span class="heart">♡</span> <span class="num">142</span></button>
+              <a class="more-link" href="#join">预约咨询</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到相关资讯，换个关键词试试，或点击“全部”查看。</div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section class="section section-alt" id="stories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">成员故事</span>
+        <h2>他们与摸久久黄久久的日常</h2>
+        <p>故事来自长期服务家庭与陪伴师的真实记录，经本人同意整理发布。</p>
+      </div>
+      <div class="story-list">
+        <article class="story">
+          <p>母亲一开始不太愿意让陌生人来家里。摸久久黄久久第一次派了位会做桂花糕的陪伴师，两个人从厨房聊起，现在每周三她都会提前把围裙准备好。</p>
+          <div class="story-author">
+            <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=80" alt="成员林女士头像，摸久久黄久久陪伴家庭" loading="lazy" width="120" height="120">
+            <div><b>林女士</b><span>杭州 · 陪伴家庭</span></div>
+          </div>
+        </article>
+        <article class="story">
+          <p>我做陪伴师第四年了。摸久久黄久久一直要求我们写“相处笔记”，哪怕只有一句。翻起来才知道，原来那句“今天阳光好，我们去楼下走了两圈”已经写了两百多次。</p>
+          <div class="story-author">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="陪伴师周先生头像，摸久久黄久久认证生活陪伴师" loading="lazy" width="120" height="120">
+            <div><b>周先生</b><span>认证生活陪伴师 · 4 年</span></div>
+          </div>
+        </article>
+        <article class="story">
+          <p>孩子最开始喊“阿姨”，三个月后自己改口叫“久久”。摸久久黄久久没有刻意教，只是每次来都记得他喜欢哪本绘本。被记住，对孩子来说就是最大的礼貌。</p>
+          <div class="story-author">
+            <img class="avatar" src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=120&q=80" alt="成员陈女士头像，摸久久黄久久周末久伴计划家庭" loading="lazy" width="120" height="120">
+            <div><b>陈女士</b><span>宁波 · 周末久伴计划</span></div>
+          </div>
+        </article>
+        <article class="story">
+          <p>以前觉得陪伴就是“在场”。在摸久久黄久久培训后我才明白，在场只是开始，能接住对方的沉默、记得他不爱吃的菜，才是真的陪伴。</p>
+          <div class="story-author">
+            <img class="avatar" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=120&q=80" alt="陪伴师吴女士头像，摸久久黄久久认证生活陪伴师" loading="lazy" width="120" height="120">
+            <div><b>吴女士</b><span>认证生活陪伴师 · 2 年</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin:0 auto 36px">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于摸久久黄久久，你可能想知道</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">摸久久黄久久的陪伴师如何筛选？<span class="mark">+</span></button>
+          <div class="faq-a"><p>所有陪伴师需通过身份核验、无犯罪记录核查、情景沟通测评与至少 40 小时培训。摸久久黄久久还会在服务首月进行两次回访，确认相处是否顺畅。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以指定同一位陪伴师长期服务吗？<span class="mark">+</span></button>
+          <div class="faq-a"><p>可以。摸久久黄久久优先保障长期匹配，除非陪伴师个人原因或家庭主动更换，否则不会随意调整。长期服务更能建立信任与默契。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">服务过程中如何保障安全？<span class="mark">+</span></button>
+          <div class="faq-a"><p>每次上门均需打卡记录，服务结束由家庭与陪伴师双向评价。遇到身体不适或情绪异常等情况，摸久久黄久久启动三级响应：先联系家属，再联系社区，必要时协助就医。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">首次体验收费吗？<span class="mark">+</span></button>
+          <div class="faq-a"><p>首次体验为 90 分钟免费沟通与需求评估，不含具体照料内容。摸久久黄久久认为先认识再服务，比直接下单更负责。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何成为摸久久黄久久的陪伴师？<span class="mark">+</span></button>
+          <div class="faq-a"><p>可通过页面底部“加入计划”提交资料，我们会在 5 个工作日内联系。摸久久黄久久更看重耐心、表达与稳定意愿，而非仅仅看重经验年限。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN / CTA -->
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>从一次 90 分钟的免费沟通开始</h2>
+          <p>说说家里的节奏、担心的事和期待的样子。摸久久黄久久会根据这些信息，为你匹配一位合适的陪伴师，再一起决定下一步。</p>
+        </div>
+        <div class="cta-side">
+          <button class="btn btn-primary" id="openModal">预约免费沟通</button>
+          <button class="btn btn-ghost" id="copyLink" style="border-color:#fff;color:#fff">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="logo-mark">久久</span>摸久久黄久久</div>
+        <p>专注家庭陪伴与生活服务的温馨平台。摸久久黄久久，让每一次相处都温暖长久。</p>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#services">日常照料计划</a></li>
+          <li><a href="#services">周末久伴计划</a></li>
+          <li><a href="#services">节日温暖计划</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#about">平台理念</a></li>
+          <li><a href="#news">生活资讯</a></li>
+          <li><a href="#stories">成员故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="#join">预约沟通</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">加入计划</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 摸久久黄久久 版权所有</span>
+      <span>温馨提示：页面内容为品牌介绍，具体服务以沟通确认为准。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">预约免费沟通</h3>
+    <p>留下联系方式与一句话需求，摸久久黄久久会在 1 个工作日内与你联系。信息仅用于本次沟通。</p>
+    <label for="mName">称呼</label>
+    <input id="mName" type="text" placeholder="如：林女士">
+    <label for="mPhone">联系方式</label>
+    <input id="mPhone" type="tel" placeholder="手机号或微信">
+    <label for="mNote">想说的话</label>
+    <textarea id="mNote" rows="3" placeholder="例如：希望每周三下午有人陪母亲散步"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel" style="padding:9px 20px">取消</button>
+      <button class="btn btn-primary" id="modalSubmit" style="padding:9px 20px">提交预约</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = document.querySelectorAll('#newsGrid .news-card');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.querySelector('p').textContent.toLowerCase();
+      var catOk = (activeFilter === 'all' || cat === activeFilter);
+      var kwOk = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      if(catOk && kwOk){ card.style.display = ''; visible++; }
+      else { card.style.display = 'none'; }
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      n += liked ? 1 : -1;
+      numEl.textContent = n;
+      btn.querySelector('.heart').textContent = liked ? '♥' : '♡';
+      if(liked) showToast('已记录你的喜欢');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 弹窗：预约 / 投稿入口 */
+  var mask = document.getElementById('modalMask');
+  var openBtn = document.getElementById('openModal');
+  function openModal(){
+    mask.classList.add('show');
+    document.getElementById('mName').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  openBtn.addEventListener('click', openModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    var name = document.getElementById('mName').value.trim();
+    var phone = document.getElementById('mPhone').value.trim();
+    if(!name || !phone){
+      showToast('请填写称呼与联系方式');
+      return;
+    }
+    closeModal();
+    showToast('预约已收到，摸久久黄久久将尽快联系你');
+    document.getElementById('mName').value = '';
+    document.getElementById('mPhone').value = '';
+    document.getElementById('mNote').value = '';
+  });
+
+  /* 复制链接 Toast */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var link = window.location.href;
+    function done(){ showToast('链接已复制，可分享给家人'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(done).catch(function(){
+        fallbackCopy(link, done);
+      });
+    } else {
+      fallbackCopy(link, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); cb(); } catch(e){ showToast('复制失败，请手动复制地址栏'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+  </html>
